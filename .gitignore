@@ -1,0 +1,13 @@
+*.pyc
+*.pyd
+*.pyo
+__pycache__/
+*.egg-info/
+*.egg
+build/
+dist/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+*.docx
